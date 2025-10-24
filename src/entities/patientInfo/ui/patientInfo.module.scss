@@ -1,3 +1,5 @@
+@use "@app/styles/mixins" as *;
+
 .patient_info {
   width: 100%;
   padding-top: 20px;
@@ -13,7 +15,12 @@
   }
 
   .info_title {
-    width: 25%;
+    width: 35%;
     border-right: 1px solid var(--color-grey-dark);
+     word-break: break-all;
+  }
+
+  @include desktop {
+    width: 25%;
   }
 }

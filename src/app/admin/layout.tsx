@@ -3,9 +3,9 @@ import 'primereact/resources/themes/lara-light-green/theme.css';
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
     return (
-        <main style={{ display: 'flex' }}>
+        <main >
             <AdminSidebar />
-            <section style={{ marginLeft: '250px', flex: 1 }}>
+            <section className="admin_layout">
                 {children}
             </section>
         </main>

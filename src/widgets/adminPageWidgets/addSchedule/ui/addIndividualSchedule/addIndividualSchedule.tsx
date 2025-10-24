@@ -7,6 +7,7 @@ import { scheduleTime } from "@/shared/constants/scheduleTime";
 import { useSpecialistScdulesStore } from "@/shared/store/useSpecialistScdulesStore";
 import Button from "@/shared/ui/button/button";
 import { addIndividualSchedule } from "../../api/addIndividualSchedule";
+import styles from "./addIndividualSchedule.module.scss";
 
 const AddIndividualSchedule = () => {
   const { specialists, fetchSpecialists } = useSpecialistsStore();
@@ -99,8 +100,8 @@ const AddIndividualSchedule = () => {
   }, []);
 
   return (
-    <form className="p-4 flex gap-4 relative" onSubmit={handleSubmit}>
-      <div className="flex grid gap-2">
+    <form className={styles.formWrapper} onSubmit={handleSubmit}>
+      <div className={styles.form}>
         <Dropdown
           checkmark={true}
           value={selectedSpecialist}
@@ -110,7 +111,6 @@ const AddIndividualSchedule = () => {
           options={specialists}
           optionLabel="firstName"
           placeholder="Выберите специалиста"
-          className="p-2 col-3"
         />
         <Dropdown
           checkmark={true}
@@ -121,7 +121,6 @@ const AddIndividualSchedule = () => {
           options={patients}
           optionLabel="firstName"
           placeholder="Выберите пациента"
-          className="p-2 col-3"
         />
         <Dropdown
           checkmark={true}
@@ -132,7 +131,6 @@ const AddIndividualSchedule = () => {
           options={addSceduleFormDays}
           optionLabel="day"
           placeholder="Выберите день"
-          className="p-2 col-3"
         />
         <Dropdown
           placeholder={"Время начало"}
@@ -142,7 +140,6 @@ const AddIndividualSchedule = () => {
           options={scheduleTime}
           optionLabel="time"
           value={selectedStartTime}
-          className="p-2 col-3"
         />
         <Dropdown
           placeholder={"Время окончяние"}
@@ -152,10 +149,9 @@ const AddIndividualSchedule = () => {
           options={scheduleTime}
           optionLabel="time"
           value={selectedEndTime}
-          className="p-2 col-3"
         />
       </div>
-      <Button color="green" type="submit" className="absolute right-0 bottom-0">
+      <Button color="green" type="submit" className={styles.submitBtn}>
         Создать
       </Button>
     </form>

@@ -2,9 +2,9 @@ import ManageMainPageContent from "@/widgets/adminPageWidgets/manageMainPageCont
 
 const Admin = () => {
     return (
-        <main className="wrapper">
+        <section className="wrapper">
             <ManageMainPageContent/>
-        </main>
+        </section>
     );
 };
 

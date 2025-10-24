@@ -21,7 +21,7 @@ const AdminSidebar = () => {
 
   return (
     <aside className={styles.sidebar}>
-      <div className="flex align-items-center justify-content-between px-4 pt-3 flex-shrink-0">
+      <div className={styles.sidebar_title}>
         <span className="inline-flex align-items-center gap-2">
           <TextType variant={"bigP"} color={"blue"}>
             ABA Планета
@@ -37,7 +37,7 @@ const AdminSidebar = () => {
             >
               <Link
                 href={item.href}
-                className={`p-ripple flex align-items-center cursor-pointer p-3 border-round transition-duration-150 transition-colors w-full`}
+                className={styles.path_link}
               >
                 <i className={`${item.icon} mr-2`}></i>
                 <span>
@@ -49,7 +49,8 @@ const AdminSidebar = () => {
           ))}
         </ul>
       </div>
-      <div className="flex align-items-center gap-2 mt-auto mx-auto cursor-pointer"
+      <div 
+        className={styles.exit}
         onClick={() => {destroyCookie(null, "token"), router.push("/auth")}}
       >
         <i className="pi pi-sign-out"/>

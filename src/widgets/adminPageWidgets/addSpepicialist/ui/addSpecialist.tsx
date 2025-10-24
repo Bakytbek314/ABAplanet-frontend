@@ -108,7 +108,6 @@ const AddSpecialist = () => {
               </div>
             )
           )}
-          <div className="flex w-3 justify-content-between">
             <Dropdown
               checkmark={true}
               value={selectedSpecialization}
@@ -119,9 +118,9 @@ const AddSpecialist = () => {
               options={specializations}
               optionLabel="name"
               placeholder="Выберите специальность"
-              className="p-2 w-8"
+              className="p-2"
             />
-            <InputNumber
+            {/* <InputNumber
               value={formData.salaryPercent}
               onValueChange={handleSalaryPercentChange}
               showButtons
@@ -134,8 +133,7 @@ const AddSpecialist = () => {
               max={100}
               size={1}
               className="flex-2"
-            />
-          </div>
+            /> */}
           <Button color={"green"} type="submit" className="ml-auto mr-4">
             Добавить
           </Button>

@@ -29,12 +29,12 @@ const AddSchedule = () => {
           <TabPanel header="Индивидуальное" headerClassName="ml-4 mb-2">
             <AddIndividualSchedule />
           </TabPanel>
-          <TabPanel header="Добавить в групповое" headerClassName="ml-4 mb-2">
+          {/* <TabPanel header="Добавить в групповое" headerClassName="ml-4 mb-2">
             <AddToGroupSchedule/>
           </TabPanel>
           <TabPanel header="Создать групповое" headerClassName="ml-4 mb-2">
             <CreateGroupSchedule/>
-          </TabPanel>
+          </TabPanel> */}
         </TabView>
       </AccordionTab>
     </Accordion>

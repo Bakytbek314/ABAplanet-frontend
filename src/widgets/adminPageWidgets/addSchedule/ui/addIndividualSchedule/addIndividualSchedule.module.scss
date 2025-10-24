@@ -1,0 +1,35 @@
+@use "@app/styles/mixins" as *;
+
+.formWrapper {
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    :global(.p-dropdown) {
+      padding: 8px;
+      width: 100%;
+    }
+  }
+
+  .submitBtn {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+  }
+}
+
+@include desktop {
+  .formWrapper {
+    .form {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+  }
+}

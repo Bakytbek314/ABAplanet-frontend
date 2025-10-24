@@ -39,7 +39,7 @@ const SpecialistsList = () => {
             className="mb-3"
             key={i}
           >
-            <div className="p-4">
+            <div className="p-2">
               <TabView >
                 <TabPanel
                   header="О специалисте"

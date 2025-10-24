@@ -1,10 +1,21 @@
+@use "@app/styles/mixins" as *;
+
 .form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px 5px;
+}
+
+@include desktop {
+  .form {
     display: flex;
     flex-wrap: wrap;
-    padding: 20px;
     gap: 20px;
+    padding: 20px;
 
     div {
-        width: 48%;
+      width: 48%;
     }
+  }
 }

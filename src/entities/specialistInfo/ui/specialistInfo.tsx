@@ -16,10 +16,10 @@ const SpecialistInfo = (props: SpecialistInfoProps) => {
   const renderField = (label: string, value: string) => (
     <div className={styles.info}>
       <div className={styles.info_title}>
-        <TextType variant="bigP">{label}</TextType>
+        <TextType variant="mediumP">{label}</TextType>
       </div>
       <div>
-          <TextType variant="bigP">{value}</TextType>
+          <TextType variant="mediumP">{value}</TextType>
       </div>
     </div>
   );
@@ -32,10 +32,10 @@ const SpecialistInfo = (props: SpecialistInfoProps) => {
       {renderField("Телефон", telephoneNumber)}
       <div className={styles.info}>
         <div className={styles.info_title}>
-          <TextType variant="bigP">Дата регистрации</TextType>
+          <TextType variant="mediumP">Дата регистрации</TextType>
         </div>
         <div>
-          <TextType variant="bigP">{useFormateDate(createdAt)}</TextType>
+          <TextType variant="mediumP">{useFormateDate(createdAt)}</TextType>
         </div>
       </div>
     </div>
