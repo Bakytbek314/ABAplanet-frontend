@@ -25,7 +25,7 @@ const Gallery = () => {
                     {photos.map((elem, index) => (
                         <SwiperSlide key={index}>
                             <div className={styles.slider}>
-                                <Image src={elem.photo} alt="room" width={1000} height={1000} />
+                                <Image src={elem.photo} alt="room" loading='lazy' width={1000} height={1000}/>
                             </div>
                         </SwiperSlide>
                     ))}

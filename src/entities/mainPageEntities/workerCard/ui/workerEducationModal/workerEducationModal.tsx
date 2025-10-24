@@ -16,7 +16,7 @@ const WorkerEducationModal = ({workerEducationLicense, onModalClose}: WorkerEduc
         <section className={styles.worker_education_modal_popup}>
             <div className={styles.education_license} ref={modalRef}>
                 <IoIosCloseCircleOutline onClick={onModalClose}/>
-                <Image src={workerEducationLicense ? workerEducationLicense : AltPhoto as any} alt="worker"/>
+                <Image src={workerEducationLicense ? workerEducationLicense : AltPhoto as any} loading='lazy' alt="worker"/>
             </div>
         </section>
     );

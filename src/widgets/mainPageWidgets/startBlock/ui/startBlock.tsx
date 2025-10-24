@@ -13,7 +13,7 @@ const StartBlock = () => {
             <div className="container">
                 <div className={styles.start_block}>
                     <div className={styles.img}>
-                        <Image src={Photo} alt="photo" unoptimized/>
+                        <Image src={Photo} alt="photo" loading='lazy' unoptimized/>
                     </div>
                     <div className={styles.content_text}>
                         <div className={styles.title}>

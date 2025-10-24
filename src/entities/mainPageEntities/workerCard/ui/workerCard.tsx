@@ -22,6 +22,7 @@ const WorkerCard = ( { name, photo, description, onModalOpen, education, id }: W
                 <Image
                      src={photo ? photo : AltPhoto as unknown as string}
                      alt="photo"
+                     loading='lazy'
                 />
             </div>
             <div className={styles.worker_info} onClick={() => onShortText(id)}>
