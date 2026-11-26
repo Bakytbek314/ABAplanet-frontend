@@ -15,11 +15,11 @@ const LocationABAplanet = () => {
         if (!container) return;
 
         map = DG.map(container, {
-          center: [40.509942, 72.811327],
+          center: [40.504935, 72.81485],
           zoom: 18,
         });
 
-        DG.marker([40.510023, 72.811259])
+        DG.marker([40.504865, 72.814392])
           .addTo(map)
           .bindPopup("ABAplanet");
 

@@ -33,11 +33,11 @@ const OurContacts = () => {
                                 </TextType>
                                 <div className={styles.location}>
                                     <a
-                                        href="https://2gis.kg/osh/geo/70030076201760673/72.811274%2C40.50988?m=72.81156%2C40.510012%2F20"
+                                        href="https://2gis.kg/osh/geo/70030076150245058/72.814227%2C40.504903?m=72.81485%2C40.504935%2F19.25"
                                         target="_blank"
                                     >
                                         <TextType variant={"bigP"} color={"white"}>
-                                            <FaMapMarkerAlt/> Ленина 159
+                                            <FaMapMarkerAlt/>Алымбек Датка, 97 
                                         </TextType>
                                     </a>
                                 </div>

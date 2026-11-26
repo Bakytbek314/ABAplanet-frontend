@@ -4,8 +4,6 @@ import ArukePhoto from "../assets/images/aru.webp";
 import AyshaPhoto from "../assets/images/aysha.webp";
 import Nilu_diploma from "../assets/images/diplom_nilu.webp";
 import Aruke_serf from "../assets/images/sertif_aru.webp";
-import Zarima_serf from "../assets/images/sertif_zarima.webp";
-import Abdu_serf from "../assets/images/sertif_abdu.webp";
 
 
 
@@ -33,16 +31,9 @@ export const workerInfo: WorkerInfo[] = [
     },
     {
         id: 4,
-        name: "Зарима",
+        name: "Асел",
         photo: "",
         description: "Логопед-дефектолог. Каждое слово - это мост к миру общения.Я помогаю детям обрести уверенность в общении, преодолевать трудности с речью и строить крепкие взаимоотношения с окружающими.",
-        education: Zarima_serf
+        education: ""
     },
-    {
-        id: 5,
-        name: "Абдумажит",
-        photo: "",
-        description: "Специалист по сенсорной интеграции. Я убежден, что каждый ребенок заслуживает внимания и индивидуального подхода. Моя цель - создавать комфортные условия для обучения и развития, чтобы каждый ребенок мог раскрыть свои способности.",
-        education: Abdu_serf
-    }
 ];
